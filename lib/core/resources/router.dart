@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:go_router/go_router.dart';
 
 import 'package:mama_pill/core/presentation/view/dashboard_view.dart';
+import 'package:mama_pill/features/dispenser/presentation/screens/dispenser_screen.dart';
 import 'package:mama_pill/core/presentation/view/settings_view.dart';
 import 'package:mama_pill/core/presentation/view/splash_view.dart';
 import 'package:mama_pill/core/presentation/view/welcome_view.dart';
@@ -53,6 +54,12 @@ class AppRouter {
           pageBuilder: (context, state) =>
               NoTransitionPage(child: DashboardView(authBloc: authBloc)),
           routes: [
+            GoRoute(
+              path: AppRoutes.dispenser.path,
+              name: AppRoutes.dispenser.name,
+              pageBuilder: (context, state) =>
+                  const CupertinoPage(child: DispenserScreen()),
+            ),
             GoRoute(
               path: AppRoutes.setting.path,
               name: AppRoutes.setting.name,

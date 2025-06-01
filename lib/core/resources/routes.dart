@@ -7,6 +7,7 @@ enum AppRoutes {
   setting,
   dashboard,
   reports,
+  dispenser,
 }
 
 extension AppRoutesX on AppRoutes {
@@ -28,6 +29,8 @@ extension AppRoutesX on AppRoutes {
         return '/dashboard';
       case AppRoutes.reports:
         return 'reports';
+      case AppRoutes.dispenser:
+        return 'dispenser';
       }
   }
 
@@ -49,6 +52,8 @@ extension AppRoutesX on AppRoutes {
         return 'Dashboard';
       case AppRoutes.reports:
         return 'Reports';
+      case AppRoutes.dispenser:
+        return 'Dispenser';
       }
   }
 }
